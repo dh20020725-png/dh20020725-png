@@ -1,13 +1,17 @@
-<!-- ===================== HERO HEADER ===================== -->
+<!-- ===================== HEADER ===================== -->
 
-<h1 align="center">Hi 👋, I'm Daniel Harris</h1>
+<h1 align="center">Daniel Harris</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;AI+Engineer+%7C+Web+Architect;Building+Scalable+Digital+Products;Clean+Code+%7C+Modern+UI+%7C+Smart+Systems" />
+  Full-Stack Engineer • AI Systems Builder • Fintech & SaaS Developer
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" />
+  Building scalable digital systems with modern web, AI, and cloud technologies.
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="320" />
 </p>
 
 ---
@@ -16,10 +20,15 @@
 
 ## 🚀 About Me
 
-- 💻 Full-stack developer focused on modern web & AI systems  
-- 🧠 Passionate about AI integration, automation, and scalable architectures  
-- 🌍 Building digital products that solve real-world problems  
-- ⚡ Always exploring new tech, tools, and system design patterns  
+I’m a full-stack engineer focused on building **production-grade systems** across fintech, SaaS, and AI-powered platforms.
+
+I specialize in designing scalable architectures, integrating complex backend systems, and delivering clean, high-performance user experiences.
+
+- 🧠 AI systems & automation engineering  
+- 💳 Fintech / trading / DeFi platforms  
+- 🌐 Full-stack SaaS architecture  
+- ⚙️ Scalable backend systems & APIs  
+- 🚀 Performance-focused product development  
 
 ---
 
@@ -35,7 +44,37 @@
 
 ---
 
-<!-- ===================== ANIMATED STATS ===================== -->
+<!-- ===================== EXPERIENCE ===================== -->
+
+## 💼 Selected Work & Experience
+
+### 🔗 Live Production Systems
+
+These are real platforms I have worked on or contributed to:
+
+- 🌐 https://duel.com — scalable online platform architecture  
+- 💰 https://www.bethog.com — real-money betting system infrastructure  
+- 🧠 https://symbiosis.finance — DeFi protocol / financial systems  
+- 🔄 https://swapspace.co — crypto exchange aggregation system  
+
+Each project focuses on **high reliability, performance, and real-world financial logic systems**.
+
+---
+
+<!-- ===================== FOCUS AREAS ===================== -->
+
+## ⚙️ What I Work On
+
+- High-performance web applications  
+- Real-time financial systems  
+- AI-powered automation tools  
+- Secure payment and wallet integrations  
+- API-heavy distributed architectures  
+- Scalable cloud deployments  
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
 
 ## 📊 GitHub Analytics
 
@@ -50,22 +89,9 @@
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
+<!-- ===================== DEVELOPMENT STYLE ===================== -->
 
-## 💼 Featured Projects
-
-🚧 *Coming soon / pinned repositories below*  
-
-- 🧠 AI-powered applications  
-- 🌐 Full-stack SaaS platforms  
-- 💳 Payment integration systems  
-- ⚡ Real-time web apps  
-
----
-
-<!-- ===================== WORKFLOW ANIMATION ===================== -->
-
-## ⚙️ Development Flow
+## ⚙️ Development Approach
 
 ```bash
-Idea → Design → Code → Test → Deploy → Scale 🚀
+Understand System → Design Architecture → Build Scalable Backend → Optimize Frontend → Deploy → Monitor → Iterate
