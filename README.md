@@ -1,7 +1,7 @@
 <h1 align="center">Daniel Hanc</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;Building+Scalable+SaaS+%26+AI+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;SaaS+%26+Scalable+Systems+Builder" />
 </p>
 
 <p align="center">
@@ -12,32 +12,50 @@
 
 ## 🚀 Summary
 
-Full Stack Developer & AI Engineer with **6+ years of experience** building scalable web apps, SaaS platforms, and LLM-based systems.
+Full Stack Developer & AI Engineer with **6+ years of experience** building scalable SaaS platforms, AI systems, and production-grade backend architectures.
 
-Focused on **AI integration, backend architecture, and production-grade software design**.
+Focused on **LLM applications, system design, and high-performance web platforms**.
 
 ---
 
 ## 🧠 Core Skills
 
-**AI / LLM**
-- LLM integrations (OpenAI APIs)
-- AI app development & automation
-- Prompt engineering & workflows
+**AI / LLM Systems**
+- LLM integrations (OpenAI / API-based models)
+- AI application development
+- Prompt engineering & workflow design
+- AI automation systems
+- Agent-based systems
 
-**Backend**
-- Node.js • Python
-- REST APIs • Microservices
-- Authentication systems
+**Backend Engineering**
+- Node.js, Python, TypeScript
+- REST & GraphQL APIs
+- Microservices architecture
+- Authentication & security systems
+- High-performance backend design
 
-**Frontend**
-- React • Next.js • TypeScript
-- SaaS UI development
+**Frontend Engineering**
+- React, Next.js
+- TypeScript
+- Modern SaaS UI systems
+- Component architecture
+- Responsive UX design
 
-**Cloud / Tools**
-- PostgreSQL • MongoDB
-- Docker • Git • CI/CD
-- Vercel & cloud deployments
+**Cloud & DevOps**
+- Docker, Git, CI/CD pipelines
+- AWS / cloud deployments
+- Vercel, serverless architecture
+- System scaling & optimization
+
+---
+
+## ⚙️ Technical Snapshot
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,go,express,nestjs,prisma,postgres,mysql,mongodb,redis,docker,git,github,linux,aws,vscode" />
+
+</p>
 
 ---
 
@@ -45,32 +63,32 @@ Focused on **AI integration, backend architecture, and production-grade software
 
 ### Brainhub — Full Stack Developer  
 `2024.07 – Present`  
-Building scalable SaaS applications and backend systems with modern React/Node architecture.
+Building scalable SaaS applications and backend systems with modern architectures.
 
 ---
 
 ### Moveworks — AI Development Assistant  
 `2022.05 – 2024.06`  
-Worked on LLM-based automation systems and AI chatbot integrations.
+Worked on LLM-based automation systems and AI-driven product features.
 
 ---
 
 ### Arbisoft — Full Stack Developer  
 `2020.06 – 2022.02`  
-Developed full-stack SaaS platforms and REST APIs.
+Built SaaS platforms, APIs, and scalable backend systems.
 
 ---
 
 ### Modal Labs — AI / LLM Engineer  
 `2018.08 – 2020.05`  
-Worked on AI infrastructure and model deployment systems.
+Worked on AI infrastructure, model deployment, and system optimization.
 
 ---
 
-## ⚡ Tech Snapshot
+## ⚡ Tech Stack (Extended)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,postgres,mongodb,docker,git" />
+  <img src="https://skillicons.dev/icons?i=kubernetes,graphql,firebase,supabase,tailwind,redux,figma,postman,bash,ubuntu" />
 </p>
 
 ---
@@ -82,5 +100,5 @@ Worked on AI infrastructure and model deployment systems.
 ---
 
 <p align="center">
-  ⭐ Building scalable AI + full-stack systems ⭐
+  ⭐ Building scalable AI + full-stack systems that solve real-world problems ⭐
 </p>
