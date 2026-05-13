@@ -1,97 +1,86 @@
-<!-- ===================== HEADER ===================== -->
-
-<h1 align="center">Daniel Harris</h1>
+<h1 align="center">Daniel Hanc</h1>
 
 <p align="center">
-  Full-Stack Engineer • AI Systems Builder • Fintech & SaaS Developer
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;Building+Scalable+SaaS+%26+AI+Systems" />
 </p>
 
 <p align="center">
-  Building scalable digital systems with modern web, AI, and cloud technologies.
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="320" />
+  📍 Kraków, Poland • 🔗 https://github.com/dh20020725-png
 </p>
 
 ---
 
-<!-- ===================== ABOUT ===================== -->
+## 🚀 Summary
 
-## 🚀 About Me
+Full Stack Developer & AI Engineer with **6+ years of experience** building scalable web apps, SaaS platforms, and LLM-based systems.
 
-I’m a full-stack engineer focused on building **production-grade systems** across fintech, SaaS, and AI-powered platforms.
-
-I specialize in designing scalable architectures, integrating complex backend systems, and delivering clean, high-performance user experiences.
-
-- 🧠 AI systems & automation engineering  
-- 💳 Fintech / trading / DeFi platforms  
-- 🌐 Full-stack SaaS architecture  
-- ⚙️ Scalable backend systems & APIs  
-- 🚀 Performance-focused product development  
+Focused on **AI integration, backend architecture, and production-grade software design**.
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+## 🧠 Core Skills
 
-## 🛠️ Tech Stack
+**AI / LLM**
+- LLM integrations (OpenAI APIs)
+- AI app development & automation
+- Prompt engineering & workflows
+
+**Backend**
+- Node.js • Python
+- REST APIs • Microservices
+- Authentication systems
+
+**Frontend**
+- React • Next.js • TypeScript
+- SaaS UI development
+
+**Cloud / Tools**
+- PostgreSQL • MongoDB
+- Docker • Git • CI/CD
+- Vercel & cloud deployments
+
+---
+
+## 💼 Experience
+
+### Brainhub — Full Stack Developer  
+`2024.07 – Present`  
+Building scalable SaaS applications and backend systems with modern React/Node architecture.
+
+---
+
+### Moveworks — AI Development Assistant  
+`2022.05 – 2024.06`  
+Worked on LLM-based automation systems and AI chatbot integrations.
+
+---
+
+### Arbisoft — Full Stack Developer  
+`2020.06 – 2022.02`  
+Developed full-stack SaaS platforms and REST APIs.
+
+---
+
+### Modal Labs — AI / LLM Engineer  
+`2018.08 – 2020.05`  
+Worked on AI infrastructure and model deployment systems.
+
+---
+
+## ⚡ Tech Snapshot
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,tailwind,prisma,mongodb,mysql,postgres,git,docker,aws,linux" />
-
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,postgres,mongodb,docker,git" />
 </p>
 
 ---
 
-<!-- ===================== EXPERIENCE ===================== -->
-
-## 💼 Selected Work & Experience
-
-### 🔗 Live Production Systems
-
-These are real platforms I have worked on or contributed to:
-
-- 🌐 https://duel.com — scalable online platform architecture  
-- 💰 https://www.bethog.com — real-money betting system infrastructure  
-- 🧠 https://symbiosis.finance — DeFi protocol / financial systems  
-- 🔄 https://swapspace.co — crypto exchange aggregation system  
-
-Each project focuses on **high reliability, performance, and real-world financial logic systems**.
-
----
-
-<!-- ===================== FOCUS AREAS ===================== -->
-
-## ⚙️ What I Work On
-
-- High-performance web applications  
-- Real-time financial systems  
-- AI-powered automation tools  
-- Secure payment and wallet integrations  
-- API-heavy distributed architectures  
-- Scalable cloud deployments  
-
----
-
-<!-- ===================== GITHUB STATS ===================== -->
-
-## 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dh20020725-png&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dh20020725-png&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dh20020725-png&theme=tokyonight&hide_border=true"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" />
 </p>
 
 ---
 
-<!-- ===================== DEVELOPMENT STYLE ===================== -->
-
-## ⚙️ Development Approach
-
-```bash
-Understand System → Design Architecture → Build Scalable Backend → Optimize Frontend → Deploy → Monitor → Iterate
+<p align="center">
+  ⭐ Building scalable AI + full-stack systems ⭐
+</p>
