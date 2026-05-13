@@ -1,7 +1,7 @@
 <h1 align="center">Daniel Hanc</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;SaaS+%26+Scalable+Systems+Builder" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1100&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;SaaS+%26+Scalable+Systems+Architect;Production-Grade+AI+System+Builder" />
 </p>
 
 <p align="center">
@@ -12,40 +12,17 @@
 
 ## 🚀 Summary
 
-Full Stack Developer & AI Engineer with **6+ years of experience** building scalable SaaS platforms, AI systems, and production-grade backend architectures.
+Full Stack Developer & AI Engineer with **6+ years of experience** building scalable SaaS platforms, LLM applications, and production backend systems.
 
-Focused on **LLM applications, system design, and high-performance web platforms**.
+Focused on **AI systems, distributed architectures, and high-performance web products**.
 
 ---
 
-## 🧠 Core Skills
+## 📊 Developer Dashboard
 
-**AI / LLM Systems**
-- LLM integrations (OpenAI / API-based models)
-- AI application development
-- Prompt engineering & workflow design
-- AI automation systems
-- Agent-based systems
-
-**Backend Engineering**
-- Node.js, Python, TypeScript
-- REST & GraphQL APIs
-- Microservices architecture
-- Authentication & security systems
-- High-performance backend design
-
-**Frontend Engineering**
-- React, Next.js
-- TypeScript
-- Modern SaaS UI systems
-- Component architecture
-- Responsive UX design
-
-**Cloud & DevOps**
-- Docker, Git, CI/CD pipelines
-- AWS / cloud deployments
-- Vercel, serverless architecture
-- System scaling & optimization
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dh20020725-png&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
@@ -53,52 +30,52 @@ Focused on **LLM applications, system design, and high-performance web platforms
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,go,express,nestjs,prisma,postgres,mysql,mongodb,redis,docker,git,github,linux,aws,vscode" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,go,express,nestjs,graphql,prisma,postgres,mysql,mongodb,redis,docker,kubernetes,git,github,linux,aws,vscode,tailwind,firebase,supabase,figma,bash,postman" />
 
 </p>
 
 ---
+
+<br/>
 
 ## 💼 Experience
 
 ### Brainhub — Full Stack Developer  
 `2024.07 – Present`  
-Building scalable SaaS applications and backend systems with modern architectures.
+Building scalable SaaS applications and backend systems using modern architectures.
 
 ---
 
 ### Moveworks — AI Development Assistant  
 `2022.05 – 2024.06`  
-Worked on LLM-based automation systems and AI-driven product features.
+Worked on LLM-based automation systems and AI product integrations.
 
 ---
 
 ### Arbisoft — Full Stack Developer  
 `2020.06 – 2022.02`  
-Built SaaS platforms, APIs, and scalable backend systems.
+Developed SaaS platforms, REST APIs, and scalable backend systems.
 
 ---
 
 ### Modal Labs — AI / LLM Engineer  
 `2018.08 – 2020.05`  
-Worked on AI infrastructure, model deployment, and system optimization.
+Worked on AI infrastructure, model deployment, and system scaling.
 
 ---
 
-## ⚡ Tech Stack (Extended)
+<br/>
+
+## 🧠 Engineering Philosophy
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kubernetes,graphql,firebase,supabase,tailwind,redux,figma,postman,bash,ubuntu" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&pause=1400&color=8A8A8A&center=true&vCenter=true&width=650&lines=Scalability+comes+from+simple+architecture;AI+is+a+layer+on+clean+systems;Good+engineering+stays+invisible+under+load" />
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" />
-</p>
-
----
+<br/>
 
 <p align="center">
-  ⭐ Building scalable AI + full-stack systems that solve real-world problems ⭐
+  ⭐ AI Systems • Full Stack Engineering • Scalable SaaS Platforms ⭐
 </p>
