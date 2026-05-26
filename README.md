@@ -1,28 +1,20 @@
 <h1 align="center">Daniel Hanc</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1100&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%2F+LLM+Engineer;SaaS+%26+Scalable+Systems+Architect;Production-Grade+AI+System+Builder" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&pause=1100&color=00C2FF&center=true&vCenter=true&width=700&lines=Backend+Engineer;Distributed+Systems+Engineer;AI+%2F+LLM+Engineer;Scalable+Cloud+%2B+Web3+Infrastructure" />
 </p>
 
 <p align="center">
-  📍 Kraków, Poland • 🔗 https://github.com/dh20020725-png
+  📍 Wrocław, Poland • 🔗 github.com/dh20020725-png
 </p>
 
 ---
 
 ## 🚀 Summary
 
-Full Stack Developer & AI Engineer with **6+ years of experience** building scalable SaaS platforms, LLM applications, and production backend systems.
+Backend Engineer with **6+ years of experience** building scalable APIs, distributed systems, AI platforms, and production-grade infrastructure.
 
-Focused on **AI systems, distributed architectures, and high-performance web products**.
-
----
-
-## 📊 Developer Dashboard
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dh20020725-png&theme=tokyonight&hide_border=true"/>
-</p>
+Focused on **backend systems, cloud architecture, AI integration, and Web3-ready infrastructure**.
 
 ---
 
@@ -30,52 +22,55 @@ Focused on **AI systems, distributed architectures, and high-performance web pro
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,python,java,go,express,nestjs,graphql,prisma,postgres,mysql,mongodb,redis,docker,kubernetes,git,github,linux,aws,vscode,tailwind,firebase,supabase,figma,bash,postman" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,go,rust,java,c,cpp,cs,php,nodejs,express,nestjs,graphql,react,nextjs,vue,angular,tailwind,redux,postgres,mysql,mongodb,redis,docker,kubernetes,aws,gcp,linux,git,github,githubactions,bash,solidity,ethereum,ai,tensorflow,pytorch,sklearn&perline=10" />
 
 </p>
 
 ---
-
-<br/>
 
 ## 💼 Experience
 
-### Brainhub — Full Stack Developer  
+### Clevertech — Senior Full Stack / Backend Engineer  
 `2024.07 – Present`  
-Building scalable SaaS applications and backend systems using modern architectures.
+Scalable SaaS backend systems, cloud infrastructure, API design, production services
 
 ---
 
-### Moveworks — AI Development Assistant  
+### Darktrace — AI Development Assistant  
 `2022.05 – 2024.06`  
-Worked on LLM-based automation systems and AI product integrations.
+AI/LLM systems, backend automation pipelines, distributed AI services
 
 ---
 
-### Arbisoft — Full Stack Developer  
+### Future Processing — Full Stack Developer  
 `2020.06 – 2022.02`  
-Developed SaaS platforms, REST APIs, and scalable backend systems.
+Backend APIs, microservices, databases, system optimization, SaaS platforms
 
 ---
 
-### Modal Labs — AI / LLM Engineer  
+### Babylon Health — AI Infrastructure Engineer  
 `2018.08 – 2020.05`  
-Worked on AI infrastructure, model deployment, and system scaling.
+AI backend systems, distributed infrastructure, scalable production services
 
 ---
 
-<br/>
+## 🧠 Engineering Focus
 
-## 🧠 Engineering Philosophy
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&pause=1400&color=8A8A8A&center=true&vCenter=true&width=650&lines=Scalability+comes+from+simple+architecture;AI+is+a+layer+on+clean+systems;Good+engineering+stays+invisible+under+load" />
-</p>
+- Backend systems & distributed architecture  
+- Cloud infrastructure (AWS, GCP, Docker, Kubernetes)  
+- AI systems & LLM integration  
+- Web3 / blockchain backend infrastructure  
+- High-performance API design  
+- Scalable production systems  
 
 ---
 
-<br/>
+## ⭐ Core Strengths
 
-<p align="center">
-  ⭐ AI Systems • Full Stack Engineering • Scalable SaaS Platforms ⭐
-</p>
+- Production-grade backend engineering  
+- Cloud-native system design  
+- AI + blockchain integration experience  
+- Strong distributed systems knowledge  
+- API-first architecture for web & mobile  
+
+---
